@@ -1,54 +1,40 @@
 <template>
   <div class="pointer-events-none fixed inset-0 z-10 overflow-hidden" aria-hidden="true">
-    <!-- Animated Butterflies -->
+    <!-- Small Pink Flowers Floating -->
     <div
-      v-for="(b, idx) in butterflies"
-      :key="'b-' + idx"
-      class="absolute animate-butterfly-fly"
+      v-for="(flower, idx) in flowers"
+      :key="'f-' + idx"
+      class="absolute animate-leaf-fall"
       :style="{
-        top: b.top,
-        left: b.left,
-        animationDelay: b.delay,
-        animationDuration: b.duration,
+        top: flower.top,
+        left: flower.left,
+        animationDelay: flower.delay,
+        animationDuration: flower.duration,
       }"
     >
       <svg
-        :width="b.size"
-        :height="b.size"
-        viewBox="0 0 32 32"
+        :width="flower.size"
+        :height="flower.size"
+        viewBox="0 0 24 24"
         fill="none"
-        class="animate-wing-flap drop-shadow-xs"
+        class="drop-shadow-xs"
       >
-        <path
-          d="M16 15 C11 6, 2 7, 4 15 C5 19, 11 19, 16 16 Z"
-          fill="#C5A059"
-          fill-opacity="0.75"
-        />
-        <path
-          d="M16 15 C21 6, 30 7, 28 15 C27 19, 21 19, 16 16 Z"
-          fill="#C5A059"
-          fill-opacity="0.75"
-        />
-        <path
-          d="M16 16 C12 19, 6 24, 9 27 C12 29, 15 24, 16 18 Z"
-          fill="#1E4D3B"
-          fill-opacity="0.6"
-        />
-        <path
-          d="M16 16 C20 19, 26 24, 23 27 C20 29, 17 24, 16 18 Z"
-          fill="#1E4D3B"
-          fill-opacity="0.6"
-        />
-        <line x1="16" y1="11" x2="16" y2="23" stroke="#2C3E35" stroke-width="1.4" stroke-linecap="round" />
+        <circle cx="12" cy="7" r="4" fill="#F4A7B9" fill-opacity="0.85" />
+        <circle cx="16.8" cy="10.5" r="4" fill="#F4A7B9" fill-opacity="0.85" />
+        <circle cx="15" cy="16" r="4" fill="#E88D9F" fill-opacity="0.85" />
+        <circle cx="9" cy="16" r="4" fill="#E88D9F" fill-opacity="0.85" />
+        <circle cx="7.2" cy="10.5" r="4" fill="#F4A7B9" fill-opacity="0.85" />
+        <circle cx="12" cy="12" r="2.5" fill="#F2D06B" />
       </svg>
     </div>
 
-    <!-- Small Floating Leaves -->
+    <!-- Small Leaves Floating -->
     <div
       v-for="(leaf, idx) in leaves"
       :key="'l-' + idx"
-      class="absolute -top-6 animate-leaf-fall"
+      class="absolute animate-leaf-fall"
       :style="{
+        top: leaf.top,
         left: leaf.left,
         animationDelay: leaf.delay,
         animationDuration: leaf.duration,
@@ -67,17 +53,19 @@
 </template>
 
 <script setup>
-const butterflies = [
-  { top: '22%', left: '8%', size: 26, delay: '0s', duration: '11s' },
-  { top: '55%', left: '78%', size: 22, delay: '3.5s', duration: '13s' },
-  { top: '75%', left: '15%', size: 24, delay: '6s', duration: '12s' },
+const flowers = [
+  { top: '20%', left: '8%', size: 18, delay: '0s', duration: '11s' },
+  { top: '42%', left: '72%', size: 15, delay: '2.5s', duration: '13s' },
+  { top: '65%', left: '22%', size: 17, delay: '5s', duration: '12s' },
+  { top: '78%', left: '64%', size: 14, delay: '1.5s', duration: '14s' },
+  { top: '30%', left: '45%', size: 16, delay: '6.5s', duration: '12.5s' },
 ]
 
 const leaves = [
-  { left: '12%', size: 16, color: '#1E4D3B', delay: '0s', duration: '14s' },
-  { left: '32%', size: 14, color: '#C5A059', delay: '3s', duration: '16s' },
-  { left: '54%', size: 15, color: '#1E4D3B', delay: '6s', duration: '13s' },
-  { left: '74%', size: 13, color: '#C5A059', delay: '2s', duration: '15s' },
-  { left: '88%', size: 16, color: '#1E4D3B', delay: '8s', duration: '17s' },
+  { top: '25%', left: '16%', size: 16, color: '#1E4D3B', delay: '1s', duration: '12s' },
+  { top: '52%', left: '34%', size: 14, color: '#C5A059', delay: '3.5s', duration: '14s' },
+  { top: '68%', left: '78%', size: 15, color: '#1E4D3B', delay: '5.5s', duration: '11s' },
+  { top: '38%', left: '60%', size: 13, color: '#C5A059', delay: '2s', duration: '13s' },
+  { top: '82%', left: '12%', size: 16, color: '#1E4D3B', delay: '7s', duration: '15s' },
 ]
 </script>

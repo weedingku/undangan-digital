@@ -98,20 +98,21 @@
 
 @keyframes leafFall {
   0% {
-    transform: translateY(-10vh) translateX(0) rotate(0deg);
+    transform: translate(0, 0) rotate(0deg);
     opacity: 0;
   }
   15% {
-    opacity: 0.65;
+    opacity: 0.75;
   }
   50% {
-    transform: translateY(45vh) translateX(25px) rotate(140deg);
+    transform: translate(45px, -35px) rotate(120deg);
+    opacity: 0.8;
   }
   85% {
-    opacity: 0.65;
+    opacity: 0.75;
   }
   100% {
-    transform: translateY(105vh) translateX(-15px) rotate(280deg);
+    transform: translate(90px, -65px) rotate(240deg);
     opacity: 0;
   }
 }
