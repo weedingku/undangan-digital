@@ -9,6 +9,19 @@ const AUDIO_URL =
 export function useSyariahAudio() {
   const isPlaying = ref(false)
   let audio = null
+  let wasPlayingBeforeHide = false
+
+  function handleVisibilityChange() {
+    if (!audio) return
+    if (document.hidden) {
+      wasPlayingBeforeHide = isPlaying.value
+      if (isPlaying.value) {
+        stop()
+      }
+    } else if (wasPlayingBeforeHide) {
+      start()
+    }
+  }
 
   function initAudio() {
     if (!audio) {
@@ -18,6 +31,7 @@ export function useSyariahAudio() {
       audio.addEventListener('ended', () => {
         isPlaying.value = false
       })
+      document.addEventListener('visibilitychange', handleVisibilityChange)
     }
   }
 
@@ -50,6 +64,7 @@ export function useSyariahAudio() {
   }
 
   onUnmounted(() => {
+    document.removeEventListener('visibilitychange', handleVisibilityChange)
     if (audio) {
       audio.pause()
       audio = null
