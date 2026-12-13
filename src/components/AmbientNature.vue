@@ -1,5 +1,5 @@
 <template>
-  <div class="pointer-events-none fixed inset-0 z-10 overflow-hidden" aria-hidden="true">
+  <div class="pointer-events-none absolute inset-0 z-30 overflow-hidden" aria-hidden="true">
     <!-- Small Pink Flowers Floating -->
     <div
       v-for="(flower, idx) in flowers"

@@ -1,8 +1,5 @@
 <template>
   <div class="min-h-screen bg-[#F9F7F2] text-[#2C3E35] islamic-pattern-bg relative">
-    <!-- Ambient Butterflies & Small Leaves -->
-    <AmbientNature />
-
     <!-- Initial Page Loading Overlay -->
     <Transition
       leave-active-class="transition duration-500 ease-in"
@@ -144,10 +141,11 @@
       </section>
 
       <!-- Mempelai Section -->
-      <section id="mempelai" class="min-h-screen snap-start flex flex-col justify-center py-12 px-5 sm:px-8 max-w-3xl mx-auto text-center">
+      <section id="mempelai" class="relative overflow-hidden min-h-screen snap-start flex flex-col justify-center py-12 px-5 sm:px-8 max-w-3xl mx-auto text-center">
+        <AmbientNature />
         <div
           data-aos="fade-up"
-          class="rounded-3xl border border-[#C5A059]/30 bg-white/90 backdrop-blur-xs p-7 sm:p-10 shadow-sm"
+          class="relative z-20 rounded-3xl border border-[#C5A059]/30 bg-white/90 backdrop-blur-xs p-7 sm:p-10 shadow-sm"
         >
           <p data-aos="fade-down" class="text-xs uppercase tracking-[0.25em] text-[#C5A059] font-semibold">
             Assalamualaikum Warahmatullahi Wabarakatuh
