@@ -365,10 +365,13 @@ onMounted(() => {
   updateCountdown()
   countdownTimer = setInterval(updateCountdown, 1000)
 
-  const params = new URLSearchParams(window.location.search)
-  const to = params.get('to')
-  if (to && to.trim()) {
-    guestName.value = to.trim()
+  const search = window.location.search
+  const toMatch = search.match(/[?&]to=([^]*)/)
+  if (toMatch && toMatch[1]) {
+    const decoded = decodeURIComponent(toMatch[1].replace(/\+/g, ' ')).trim()
+    if (decoded) {
+      guestName.value = decoded
+    }
   }
 
   AOS.init({
