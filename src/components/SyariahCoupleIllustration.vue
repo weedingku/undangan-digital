@@ -71,7 +71,7 @@
           font-weight="700"
           letter-spacing="2"
         >
-          A &amp; R
+          R &amp; A
         </text>
 
         <!-- Bottom Botanical Accent -->

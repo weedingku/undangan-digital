@@ -24,7 +24,7 @@
       </h1>
 
       <p data-aos="fade-up" data-aos-delay="100" class="mt-2 font-serif-display italic text-2xl sm:text-3xl text-[#C5A059]">
-        Afi &amp; Rizkah
+        Rizkah &amp; Afi
       </p>
 
       <!-- Animated Syariah Couple Illustration -->

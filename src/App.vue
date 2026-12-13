@@ -12,7 +12,7 @@
         <div class="relative flex items-center justify-center w-16 h-16">
           <div class="absolute inset-0 rounded-full border-2 border-[#C5A059]/30"></div>
           <div class="absolute inset-0 rounded-full border-2 border-t-[#1E4D3B] border-r-transparent border-b-transparent border-l-transparent animate-spin"></div>
-          <span class="font-serif-display text-lg font-bold text-[#1E4D3B]">A&amp;R</span>
+          <span class="font-serif-display text-lg font-bold text-[#1E4D3B]">R&amp;A</span>
         </div>
         <p class="mt-4 text-xs uppercase tracking-[0.25em] text-[#C5A059] font-semibold animate-pulse">
           Bismillahirrahmanirrahim
@@ -101,7 +101,7 @@
           data-aos-delay="100"
           class="mt-2 font-serif-display text-4xl sm:text-5xl md:text-6xl font-semibold text-[#1E4D3B]"
         >
-          Afi &amp; Rizkah
+          Rizkah &amp; Afi
         </h1>
         <p data-aos="fade-up" data-aos-delay="150" class="mt-2 text-sm text-[#4A5D53]">
           Minggu, 17 Januari 2027
@@ -155,31 +155,12 @@
           </p>
 
           <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <!-- Groom -->
-            <div data-aos="fade-right" data-aos-delay="100" class="space-y-2 flex flex-col items-center">
-              <img
-                src="https://weedingku.github.io/undangan/src/assets/images/cowo.png"
-                alt="Nur Afianto"
-                class="h-32 w-32 object-contain rounded-full border-2 border-[#C5A059]/40 bg-[#F9F7F2] p-2 shadow-sm animate-float-slow"
-              />
-              <h2 class="font-serif-display text-3xl font-semibold text-[#1E4D3B] pt-1">
-                Nur Afianto
-              </h2>
-              <p class="text-xs uppercase tracking-widest text-[#C5A059] font-medium">
-                Putra dari
-              </p>
-              <p class="text-sm text-[#4A5D53] leading-relaxed">
-                Bapak Sutiman &amp; Ibu Mutik Anah
-              </p>
-            </div>
-
             <!-- Bride -->
-            <div data-aos="fade-left" data-aos-delay="150" class="space-y-2 flex flex-col items-center">
+            <div data-aos="fade-right" data-aos-delay="100" class="space-y-2 flex flex-col items-center">
               <img
                 src="https://weedingku.github.io/undangan/src/assets/images/cewe.png"
                 alt="Rizkah"
                 class="h-32 w-32 object-contain rounded-full border-2 border-[#C5A059]/40 bg-[#F9F7F2] p-2 shadow-sm animate-float-slow"
-                style="animation-delay: 0.8s"
               />
               <h2 class="font-serif-display text-3xl font-semibold text-[#1E4D3B] pt-1">
                 Rizkah
@@ -189,6 +170,25 @@
               </p>
               <p class="text-sm text-[#4A5D53] leading-relaxed">
                 Bapak Sobari B Azhari &amp; Ibu Siti Aminah
+              </p>
+            </div>
+
+            <!-- Groom -->
+            <div data-aos="fade-left" data-aos-delay="150" class="space-y-2 flex flex-col items-center">
+              <img
+                src="https://weedingku.github.io/undangan/src/assets/images/cowo.png"
+                alt="Nur Afianto"
+                class="h-32 w-32 object-contain rounded-full border-2 border-[#C5A059]/40 bg-[#F9F7F2] p-2 shadow-sm animate-float-slow"
+                style="animation-delay: 0.8s"
+              />
+              <h2 class="font-serif-display text-3xl font-semibold text-[#1E4D3B] pt-1">
+                Nur Afianto
+              </h2>
+              <p class="text-xs uppercase tracking-widest text-[#C5A059] font-medium">
+                Putra dari
+              </p>
+              <p class="text-sm text-[#4A5D53] leading-relaxed">
+                Bapak Sutiman &amp; Ibu Mutik Anah
               </p>
             </div>
           </div>
@@ -311,7 +311,7 @@
           اَلْحَمْدُ للَّهِ رَبِّ الْعالَمِينَ
         </p>
         <p data-aos="fade-up" data-aos-delay="250" class="mt-6 text-xs text-[#9AA8A0]">
-          Afi &amp; Rizkah • 17 Januari 2027
+          Rizkah &amp; Afi • 17 Januari 2027
         </p>
       </footer>
     </main>
