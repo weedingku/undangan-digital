@@ -1,13 +1,17 @@
 import { ref, onUnmounted } from 'vue'
-import AUDIO_URL from '../assets/song.mp3'
+import song1 from '../assets/song.mp3'
+import song2 from '../assets/song2.mp3'
+
+const PLAYLIST = [song1, song2]
 
 /**
- * Composable for Syariah wedding nasheed background audio.
+ * Composable for Syariah wedding nasheed background audio with random track selection.
  */
 export function useSyariahAudio() {
   const isPlaying = ref(false)
   let audio = null
   let wasPlayingBeforeHide = false
+  let currentIndex = Math.floor(Math.random() * PLAYLIST.length)
 
   function handleVisibilityChange() {
     if (!audio) return
@@ -21,14 +25,21 @@ export function useSyariahAudio() {
     }
   }
 
-  function initAudio() {
-    if (!audio) {
-      audio = new Audio(AUDIO_URL)
-      audio.loop = true
-      audio.volume = 0.6
-      audio.addEventListener('ended', () => {
+  function playNextRandom() {
+    currentIndex = (currentIndex + 1) % PLAYLIST.length
+    if (audio) {
+      audio.src = PLAYLIST[currentIndex]
+      audio.play().catch(() => {
         isPlaying.value = false
       })
+    }
+  }
+
+  function initAudio() {
+    if (!audio) {
+      audio = new Audio(PLAYLIST[currentIndex])
+      audio.volume = 0.6
+      audio.addEventListener('ended', playNextRandom)
       document.addEventListener('visibilitychange', handleVisibilityChange)
     }
   }
@@ -64,6 +75,7 @@ export function useSyariahAudio() {
   onUnmounted(() => {
     document.removeEventListener('visibilitychange', handleVisibilityChange)
     if (audio) {
+      audio.removeEventListener('ended', playNextRandom)
       audio.pause()
       audio = null
     }
