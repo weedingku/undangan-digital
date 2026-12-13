@@ -68,7 +68,7 @@
             v-model.trim="form.name"
             type="text"
             required
-            placeholder="Contoh: Ahmad Fauzi"
+            placeholder="Contoh: Achmad Maulana"
             class="w-full rounded-xl border border-[#C5A059]/30 bg-[#F9F7F2]/60 px-4 py-2.5 text-sm text-[#2C3E35] placeholder:text-[#9AA8A0] focus:border-[#1E4D3B] focus:outline-none focus:ring-2 focus:ring-[#1E4D3B]/15"
           />
         </div>
