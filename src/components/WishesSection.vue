@@ -166,13 +166,8 @@ const GSCRIPT_URL = import.meta.env.VITE_GSCRIPT_URL || ''
 
 const bankAccounts = [
   {
-    bank: 'Bank Syariah Indonesia (BSI)',
-    number: '7123456789',
-    holder: 'Nur Afianto',
-  },
-  {
-    bank: 'Bank Mandiri',
-    number: '1230009876543',
+    bank: 'Bank BCA',
+    number: '5660600380',
     holder: 'Rizkah',
   },
 ]
