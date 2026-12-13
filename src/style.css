@@ -66,6 +66,69 @@
   animation: pulseSoft 4s ease-in-out infinite;
 }
 
+@keyframes wingFlap {
+  0%, 100% {
+    transform: scaleX(1);
+  }
+  50% {
+    transform: scaleX(0.35);
+  }
+}
+
+@keyframes butterflyFly {
+  0% {
+    transform: translate(0, 0) rotate(-6deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate(45px, -35px) rotate(8deg);
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate(90px, -70px) rotate(-4deg);
+    opacity: 0;
+  }
+}
+
+@keyframes leafFall {
+  0% {
+    transform: translateY(-10vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.65;
+  }
+  50% {
+    transform: translateY(45vh) translateX(25px) rotate(140deg);
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(105vh) translateX(-15px) rotate(280deg);
+    opacity: 0;
+  }
+}
+
+.animate-wing-flap {
+  animation: wingFlap 0.35s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-butterfly-fly {
+  animation: butterflyFly 11s ease-in-out infinite;
+}
+
+.animate-leaf-fall {
+  animation: leafFall 14s linear infinite;
+}
+
 .islamic-pattern-bg {
   background-color: #F9F7F2;
   background-image:

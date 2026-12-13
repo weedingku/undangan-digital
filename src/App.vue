@@ -1,5 +1,8 @@
 <template>
   <div class="min-h-screen bg-[#F9F7F2] text-[#2C3E35] islamic-pattern-bg relative">
+    <!-- Ambient Butterflies & Small Leaves -->
+    <AmbientNature />
+
     <!-- Initial Page Loading Overlay -->
     <Transition
       leave-active-class="transition duration-500 ease-in"
@@ -318,6 +321,7 @@ import { ref, computed, nextTick, onMounted, onUnmounted } from 'vue'
 import AOS from 'aos'
 import { Volume2, VolumeX, CalendarHeart, Clock, MapPin, Navigation, Home, Heart, MessageCircleHeart, ChevronsDown } from 'lucide-vue-next'
 import CoverModal from './components/CoverModal.vue'
+import AmbientNature from './components/AmbientNature.vue'
 import SyariahCoupleIllustration from './components/SyariahCoupleIllustration.vue'
 import WishesSection from './components/WishesSection.vue'
 import { useSyariahAudio } from './composables/useSyariahAudio'
