@@ -187,17 +187,6 @@
             </div>
           </div>
         </div>
-        <!-- Scroll Down Indicator -->
-        <a
-          href="#mempelai"
-          data-aos="fade-up"
-          data-aos-delay="300"
-          aria-label="Scroll ke bawah"
-          class="mt-8 inline-flex flex-col items-center gap-1 text-[#6B7D73] hover:text-[#1E4D3B] transition"
-        >
-          <span class="text-[10px] uppercase tracking-[0.2em] font-medium">Scroll</span>
-          <ChevronsDown class="w-5 h-5 text-[#C5A059] animate-bounce" />
-        </a>
       </section>
 
       <!-- QS. Ar-Rum Ayat 21 -->
@@ -216,17 +205,6 @@
             — QS. Ar-Rum Ayat 21 —
           </p>
         </div>
-        <!-- Scroll Down Indicator -->
-        <a
-          href="#mempelai"
-          data-aos="fade-up"
-          data-aos-delay="300"
-          aria-label="Scroll ke bawah"
-          class="mt-8 inline-flex flex-col items-center gap-1 text-[#6B7D73] hover:text-[#1E4D3B] transition"
-        >
-          <span class="text-[10px] uppercase tracking-[0.2em] font-medium">Scroll</span>
-          <ChevronsDown class="w-5 h-5 text-[#C5A059] animate-bounce" />
-        </a>
       </section>
 
       <!-- Waktu & Tempat -->
@@ -311,17 +289,6 @@
             <span>Buka di Google Maps</span>
           </a>
         </div>
-        <!-- Scroll Down Indicator -->
-        <a
-          href="#mempelai"
-          data-aos="fade-up"
-          data-aos-delay="300"
-          aria-label="Scroll ke bawah"
-          class="mt-8 inline-flex flex-col items-center gap-1 text-[#6B7D73] hover:text-[#1E4D3B] transition"
-        >
-          <span class="text-[10px] uppercase tracking-[0.2em] font-medium">Scroll</span>
-          <ChevronsDown class="w-5 h-5 text-[#C5A059] animate-bounce" />
-        </a>
       </section>
 
       <!-- Love Gift & Ucapan Doa -->
