@@ -7,8 +7,13 @@
   >
     <div
       v-if="isOpen"
-      class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#F9F7F2] islamic-pattern-bg px-6 py-8 text-center overflow-y-auto"
+      class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#F9F7F2] islamic-pattern-bg px-4 py-6 text-center overflow-y-auto"
     >
+      <!-- Transparent Black Overlay -->
+      <div class="fixed inset-0 bg-black/50 backdrop-blur-[2px] pointer-events-none" aria-hidden="true"></div>
+
+      <!-- Cover Card -->
+      <div class="relative z-10 flex flex-col items-center w-full max-w-md rounded-3xl bg-[#F9F7F2]/95 border border-[#C5A059]/40 px-6 py-8 shadow-2xl">
       <!-- Subtle top ornament -->
       <div data-aos="fade-down" class="mb-2 text-xs tracking-[0.28em] uppercase text-[#C5A059] font-semibold">
         Bismillahirrahmanirrahim
@@ -54,6 +59,7 @@
         <MailOpen class="w-4 h-4 text-[#E6D5B8]" />
         <span>Buka Undangan</span>
       </button>
+      </div>
     </div>
   </Transition>
 </template>
