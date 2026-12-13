@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-arabic: 'Amiri', serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F9F7F2;
+    color: #2C3E35;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-serif);
+  }
+
+  .font-arabic {
+    font-family: var(--font-arabic);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes swayGentle {
+  0%, 100% {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+@keyframes pulseSoft {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.animate-sway-gentle {
+  animation: swayGentle 6s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 4s ease-in-out infinite;
+}
+
+.islamic-pattern-bg {
+  background-color: #F9F7F2;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(197, 160, 89, 0.12), transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='0.75' stroke-opacity='0.2'%3E%3Cpath d='M40 0 L50 30 L80 40 L50 50 L40 80 L30 50 L0 40 L30 30 Z'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='10' stroke='%231E4D3B' stroke-opacity='0.12'/%3E%3Ccircle cx='0' cy='0' r='10' stroke='%231E4D3B' stroke-opacity='0.1'/%3E%3Ccircle cx='80' cy='0' r='10' stroke='%231E4D3B' stroke-opacity='0.1'/%3E%3Ccircle cx='0' cy='80' r='10' stroke='%231E4D3B' stroke-opacity='0.1'/%3E%3Ccircle cx='80' cy='80' r='10' stroke='%231E4D3B' stroke-opacity='0.1'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 100% 100%, 80px 80px;
+}
