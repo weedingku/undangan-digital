@@ -1,7 +1,5 @@
 import { ref, onUnmounted } from 'vue'
-
-const AUDIO_URL =
-  'https://www.alameenlibrary.com/audio/anasheed/tahani%20al%20hob%20(wedding%20nasheed)%20%20muhammad%20al%20muqit.mp3'
+import AUDIO_URL from '../assets/song.mp3'
 
 /**
  * Composable for Syariah wedding nasheed background audio.

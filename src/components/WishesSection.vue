@@ -165,7 +165,8 @@ import { Gift, CreditCard, Copy, Check, Send } from 'lucide-vue-next'
 const GSCRIPT_URL = import.meta.env.VITE_GSCRIPT_URL || ''
 
 const bankAccounts = [
-  {
+
+{
     bank: 'Bank BCA',
     number: '5660600380',
     holder: 'Rizkah',
