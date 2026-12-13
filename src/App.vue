@@ -42,16 +42,17 @@
       <VolumeX v-else class="w-4 h-4" />
     </button>
 
-    <!-- Bottom Navigation Bar -->
+    <!-- Bottom Navigation Bar (Visible After Invitation Opened) -->
     <nav
       v-if="!isCoverOpen"
       aria-label="Navigasi Undangan"
-      class="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-md rounded-2xl bg-white/90 backdrop-blur-md border border-[#C5A059]/30 shadow-lg shadow-[#1E4D3B]/10 px-2 py-1.5"
+      class="fixed bottom-3 left-1/2 -translate-x-1/2 z-[60] w-[calc(100%-2rem)] max-w-md rounded-2xl bg-white/90 backdrop-blur-md border border-[#C5A059]/30 shadow-lg shadow-[#1E4D3B]/10 px-2 py-1.5"
     >
       <ul class="grid grid-cols-4 gap-1">
         <li>
           <a
             href="#home"
+            @click="navigateFromNav('#home')"
             class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[#4A5D53] hover:text-[#1E4D3B] hover:bg-[#1E4D3B]/5 transition"
           >
             <Home class="w-4 h-4" />
@@ -61,6 +62,7 @@
         <li>
           <a
             href="#mempelai"
+            @click="navigateFromNav('#mempelai')"
             class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[#4A5D53] hover:text-[#1E4D3B] hover:bg-[#1E4D3B]/5 transition"
           >
             <Heart class="w-4 h-4" />
@@ -70,6 +72,7 @@
         <li>
           <a
             href="#tanggal"
+            @click="navigateFromNav('#tanggal')"
             class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[#4A5D53] hover:text-[#1E4D3B] hover:bg-[#1E4D3B]/5 transition"
           >
             <CalendarHeart class="w-4 h-4" />
@@ -79,6 +82,7 @@
         <li>
           <a
             href="#ucapan"
+            @click="navigateFromNav('#ucapan')"
             class="flex flex-col items-center justify-center gap-0.5 py-1.5 rounded-xl text-[#4A5D53] hover:text-[#1E4D3B] hover:bg-[#1E4D3B]/5 transition"
           >
             <MessageCircleHeart class="w-4 h-4" />
@@ -91,7 +95,7 @@
     <!-- Main Invitation Content -->
     <main v-if="!isCoverOpen" class="pb-24">
       <!-- Hero Section (1 Full Page) -->
-      <section id="home" class="min-h-screen flex flex-col items-center justify-center py-12 px-5 text-center max-w-3xl mx-auto">
+      <section id="home" class="min-h-screen snap-start flex flex-col items-center justify-center py-12 px-5 text-center max-w-3xl mx-auto">
         <p data-aos="fade-down" class="text-xs tracking-[0.28em] uppercase text-[#C5A059] font-semibold">
           Walimatul Ursy
         </p>
@@ -128,10 +132,11 @@
         <!-- Scroll Down Indicator -->
         <a
           href="#mempelai"
+          @click.prevent="scrollToSection('#mempelai')"
           data-aos="fade-up"
           data-aos-delay="300"
           aria-label="Scroll ke bawah"
-          class="mt-8 inline-flex flex-col items-center gap-1 text-[#6B7D73] hover:text-[#1E4D3B] transition"
+          class="mt-8 inline-flex flex-col items-center gap-1 text-[#6B7D73] hover:text-[#1E4D3B] transition cursor-pointer"
         >
           <span class="text-[10px] uppercase tracking-[0.2em] font-medium">Scroll</span>
           <ChevronsDown class="w-5 h-5 text-[#C5A059] animate-bounce" />
@@ -139,7 +144,7 @@
       </section>
 
       <!-- Mempelai Section -->
-      <section id="mempelai" class="py-12 px-5 sm:px-8 max-w-3xl mx-auto text-center">
+      <section id="mempelai" class="min-h-screen snap-start flex flex-col justify-center py-12 px-5 sm:px-8 max-w-3xl mx-auto text-center">
         <div
           data-aos="fade-up"
           class="rounded-3xl border border-[#C5A059]/30 bg-white/90 backdrop-blur-xs p-7 sm:p-10 shadow-sm"
@@ -189,29 +194,28 @@
               </p>
             </div>
           </div>
-        </div>
-      </section>
 
-      <!-- QS. Ar-Rum Ayat 21 -->
-      <section class="py-10 px-5 sm:px-8 max-w-3xl mx-auto">
-        <div
-          data-aos="fade-up"
-          class="rounded-3xl bg-[#1E4D3B] text-[#F9F7F2] p-7 sm:p-10 text-center shadow-lg shadow-[#1E4D3B]/15 relative overflow-hidden"
-        >
-          <p class="text-xs uppercase tracking-[0.22em] text-[#E6D5B8] font-semibold">
-            Allah Subhanahu Wa Ta'ala berfirman
-          </p>
-          <blockquote class="mt-4 font-serif-display italic text-lg sm:text-xl leading-relaxed text-[#FDFBF7]">
-            “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”
-          </blockquote>
-          <p class="mt-4 text-xs sm:text-sm font-semibold tracking-wider text-[#E6D5B8]">
-            — QS. Ar-Rum Ayat 21 —
-          </p>
+          <!-- QS. Ar-Rum Ayat 21 -->
+          <div
+            data-aos="fade-up"
+            data-aos-delay="200"
+            class="mt-8 rounded-2xl bg-[#1E4D3B] text-[#F9F7F2] p-6 sm:p-8 text-center shadow-md shadow-[#1E4D3B]/15"
+          >
+            <p class="text-[11px] sm:text-xs uppercase tracking-[0.22em] text-[#E6D5B8] font-semibold">
+              Allah Subhanahu Wa Ta'ala berfirman
+            </p>
+            <blockquote class="mt-3 font-serif-display italic text-base sm:text-lg leading-relaxed text-[#FDFBF7]">
+              “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”
+            </blockquote>
+            <p class="mt-3 text-xs font-semibold tracking-wider text-[#E6D5B8]">
+              — QS. Ar-Rum Ayat 21 —
+            </p>
+          </div>
         </div>
       </section>
 
       <!-- Waktu & Tempat -->
-      <section id="tanggal" class="py-12 px-5 sm:px-8 max-w-3xl mx-auto text-center">
+      <section id="tanggal" class="min-h-screen snap-start flex flex-col justify-center py-12 px-5 sm:px-8 max-w-3xl mx-auto text-center">
         <div data-aos="fade-up">
           <div class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#1E4D3B]/10 text-[#1E4D3B] mb-4">
             <CalendarHeart class="w-6 h-6" />
@@ -367,6 +371,24 @@ function openInvitation() {
     })
     AOS.refreshHard()
   })
+}
+
+function scrollToSection(hash) {
+  const target = document.querySelector(hash)
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  }
+}
+
+function navigateFromNav(hash) {
+  if (isCoverOpen.value) {
+    openInvitation()
+    nextTick(() => {
+      scrollToSection(hash)
+    })
+  } else {
+    scrollToSection(hash)
+  }
 }
 
 onMounted(() => {

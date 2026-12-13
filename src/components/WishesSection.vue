@@ -1,5 +1,5 @@
 <template>
-  <section id="ucapan" class="py-16 px-5 sm:px-8 max-w-3xl mx-auto">
+  <section id="ucapan" class="min-h-screen snap-start flex flex-col justify-center py-16 px-5 sm:px-8 max-w-3xl mx-auto">
     <!-- Love Gift -->
     <div data-aos="fade-up" class="text-center mb-12">
       <div data-aos="zoom-in" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#1E4D3B]/10 text-[#1E4D3B] mb-4">

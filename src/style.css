@@ -8,6 +8,10 @@
     --font-arabic: 'Amiri', serif;
   }
 
+  html {
+    scroll-snap-type: y proximity;
+  }
+
   body {
     font-family: var(--font-sans);
     background-color: #F9F7F2;
