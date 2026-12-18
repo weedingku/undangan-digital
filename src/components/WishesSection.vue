@@ -42,6 +42,42 @@
           </button>
         </div>
       </div>
+      <!-- Alamat Pengiriman Kado / Gift -->
+      <div
+        data-aos="fade-up"
+        data-aos-delay="350"
+        class="mt-5 rounded-2xl border border-[#C5A059]/30 bg-white p-5 shadow-sm text-left"
+      >
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-[#C5A059]">
+            Alamat Pengiriman Kado / Gift
+          </span>
+          <MapPin class="w-4 h-4 text-[#1E4D3B]/60" />
+        </div>
+        <p class="mt-2.5 text-sm text-[#4A5D53] leading-relaxed">
+          Jl. Mampang Prapatan XV No.12, RT.12/RW.5, Duren Tiga, Kec. Pancoran, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12760
+        </p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            @click="copyAccount(giftAddress)"
+            class="inline-flex items-center gap-1.5 rounded-lg bg-[#F9F7F2] px-3 py-1.5 text-xs font-medium text-[#1E4D3B] border border-[#1E4D3B]/20 hover:bg-[#1E4D3B] hover:text-white transition cursor-pointer"
+          >
+            <Check v-if="copiedNumber === giftAddress" class="w-3.5 h-3.5" />
+            <Copy v-else class="w-3.5 h-3.5" />
+            <span>{{ copiedNumber === giftAddress ? 'Tersalin!' : 'Salin Alamat' }}</span>
+          </button>
+          <a
+            href="https://maps.google.com/?q=-6.2519384655577595,106.83418214762719"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 rounded-lg bg-[#1E4D3B] px-3 py-1.5 text-xs font-medium text-white hover:bg-[#163A2C] transition"
+          >
+            <Navigation class="w-3.5 h-3.5 text-[#E6D5B8]" />
+            <span>Buka di Google Maps</span>
+          </a>
+        </div>
+      </div>
     </div>
 
     <!-- Form Ucapan & Doa -->
@@ -160,9 +196,12 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
-import { Gift, CreditCard, Copy, Check, Send } from 'lucide-vue-next'
+import { Gift, CreditCard, Copy, Check, Send, MapPin, Navigation } from 'lucide-vue-next'
 
 const GSCRIPT_URL = import.meta.env.VITE_GSCRIPT_URL || ''
+
+const giftAddress =
+  'Jl. Mampang Prapatan XV No.12, RT.12/RW.5, Duren Tiga, Kec. Pancoran, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12760'
 
 const bankAccounts = [
 
