@@ -1,9 +1,7 @@
 import { ref, onUnmounted } from 'vue'
 import song1 from '../assets/song1.mp3'
-import song2 from '../assets/song2.mp3'
-import song3 from '../assets/song3.mp3'
 
-const PLAYLIST = [song1, song2, song3]
+const PLAYLIST = [song1]
 
 /**
  * Composable for Syariah wedding nasheed background audio with random track selection.
