@@ -1,5 +1,5 @@
 import { ref, onUnmounted } from 'vue'
-import song1 from '../assets/song1.mp3'
+import song1 from '../assets/song.mp3'
 
 const PLAYLIST = [song1]
 
