@@ -1,5 +1,8 @@
 <template>
   <div class="min-h-screen bg-[#F9F7F2] text-[#2C3E35] islamic-pattern-bg relative">
+    <!-- Celebratory Fireworks on Open (15s) -->
+    <CelebrationFireworks :active="showFireworks" :duration-ms="15000" />
+
     <!-- Initial Page Loading Overlay -->
     <Transition
       leave-active-class="transition duration-500 ease-in"
@@ -323,6 +326,7 @@ import { ref, computed, nextTick, onMounted, onUnmounted } from 'vue'
 import AOS from 'aos'
 import { Volume2, VolumeX, CalendarHeart, Clock, MapPin, Navigation, Home, Heart, MessageCircleHeart, ChevronsDown } from 'lucide-vue-next'
 import CoverModal from './components/CoverModal.vue'
+import CelebrationFireworks from './components/CelebrationFireworks.vue'
 import AmbientNature from './components/AmbientNature.vue'
 import SyariahCoupleIllustration from './components/SyariahCoupleIllustration.vue'
 import WishesSection from './components/WishesSection.vue'
@@ -330,6 +334,7 @@ import { useSyariahAudio } from './composables/useSyariahAudio'
 
 const isLoading = ref(true)
 const isCoverOpen = ref(true)
+const showFireworks = ref(false)
 const guestName = ref('')
 const { isPlaying, start: startAudio, toggle: toggleAudio } = useSyariahAudio()
 
@@ -358,6 +363,7 @@ const countdownUnits = computed(() => [
 
 function openInvitation() {
   isCoverOpen.value = false
+  showFireworks.value = true
   startAudio()
   nextTick(() => {
     AOS.init({
